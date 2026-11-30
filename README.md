@@ -4,16 +4,24 @@
 
 **MyCFWod** — 装在口袋里的 CrossFit 训练手册
 
-[![version](https://img.shields.io/badge/version-v2.17-9ece00?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-v2.17.1-9ece00?style=flat-square)](CHANGELOG.md)
 [![platform](https://img.shields.io/badge/platform-iOS%20%7C%20Android%20%7C%20Web-4078c0?style=flat-square)](docs/USAGE.md)
 [![stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JavaScript-ef8c1c?style=flat-square)](#技术实现)
 [![license](https://img.shields.io/badge/license-Proprietary-d9534f?style=flat-square)](LICENSE)
 
-[在线体验](https://a9269491c75fe5d9c.app.workbuddy.host/?sharecode=SBB6EUCR4K) · [使用手册](docs/USAGE.md) · [更新日志](CHANGELOG.md) · [部署说明](docs/DEPLOYMENT.md)
+[在线体验 · GitHub Pages](https://qrltu.github.io/MyCrossfitWod/) · [备用线路](https://a9269491c75fe5d9c.app.workbuddy.host/?sharecode=SBB6EUCR4K) · [使用手册](docs/USAGE.md) · [更新日志](CHANGELOG.md) · [部署说明](docs/DEPLOYMENT.md)
 
 </div>
 
 ---
+
+## 界面预览
+
+<p align="center"><img src="docs/screenshots/showcase-main.png" alt="核心界面：随机生成、训练计划与 1RM、训练计时器、浅色英文主题" width="100%"></p>
+
+<p align="center"><img src="docs/screenshots/showcase-tabs.png" alt="更多页签：课表、WOD 索引、热身、术语字典" width="100%"></p>
+
+> 单屏架构 + 固定底部 6 页签；支持深色 / 浅色外观与简体 / 繁體 / English 三语言切换。
 
 ## 项目简介
 
@@ -57,7 +65,7 @@
 
 ### 在线使用
 
-直接用 Safari 打开 [在线地址](https://a9269491c75fe5d9c.app.workbuddy.host/?sharecode=SBB6EUCR4K)。
+直接用 Safari 打开 [GitHub Pages 在线地址](https://qrltu.github.io/MyCrossfitWod/)（推荐），或使用 [备用线路](https://a9269491c75fe5d9c.app.workbuddy.host/?sharecode=SBB6EUCR4K)。
 
 ### 添加到主屏幕（推荐）
 
@@ -100,7 +108,7 @@
 | :--- | :--- |
 | 应用形态 | 单文件 `index.html`，内联全部 HTML / CSS / JavaScript 与静态数据，零构建、零第三方运行时依赖 |
 | 界面架构 | `body[data-tab]` + `switchTab()` 单屏切换，固定底部 tabbar，适配 iOS 安全区 |
-| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v32`） |
+| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v34`，GH Pages 版 `crossfit-wod-v34-gh`） |
 | PWA 元数据 | `manifest.json` 定义独立显示模式、名称、图标 |
 | 数据持久化 | `localStorage`，导出/导入为 JSON 文件 |
 | 声音与屏幕 | Web Audio API 蜂鸣；Wake Lock API 屏幕常亮（依赖 iOS 18.5+ 主屏幕 PWA） |
@@ -126,7 +134,11 @@ MyCrossfitWod/
 ├── LICENSE                 # 版权声明
 ├── docs/
 │   ├── USAGE.md            # 使用手册
-│   └── DEPLOYMENT.md       # 部署与发布说明
+│   ├── DEPLOYMENT.md       # 部署与发布说明
+│   └── screenshots/        # 界面截图（README 展示）
+│       ├── showcase-main.png   # 核心功能拼接图
+│       ├── showcase-tabs.png   # 页签功能拼接图
+│       └── 01~08-*.png         # 各页签原始截图
 └── .gitignore
 ```
 
