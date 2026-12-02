@@ -4,7 +4,7 @@
 
 **MyCFWod** — 装在口袋里的 CrossFit 训练手册
 
-[![version](https://img.shields.io/badge/version-v2.17.1-9ece00?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-v2.18-9ece00?style=flat-square)](CHANGELOG.md)
 [![platform](https://img.shields.io/badge/platform-iOS%20%7C%20Android%20%7C%20Web-4078c0?style=flat-square)](docs/USAGE.md)
 [![stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JavaScript-ef8c1c?style=flat-square)](#技术实现)
 [![license](https://img.shields.io/badge/license-Proprietary-d9534f?style=flat-square)](LICENSE)
@@ -42,7 +42,7 @@
 | **WOD** | 101 个 WOD 索引，支持搜索与双选组合、内置小闹钟；可编辑、新增 |
 | **热身** | 5 套套路（举重日 / 体操技巧日 / 有氧与 WOD 日 / 无器械通用版等），可编辑、新增 |
 | **计时器** | 准备 → 锻炼 → 休息 → 完成状态机；支持 EMOM / AMRAP / Tabata / 间歇与「每 X 分钟 × N 组」等预设；项目清单歌词式高亮、轮转模式、蜂鸣提示、屏幕常亮 |
-| **字典** | 专业术语 13 条、技术模板 65 个、技术动作 176 个，三模块均可编辑、新增 |
+| **字典** | 专业术语 13 条、技术模板 65 个、技术动作 176 个，三模块均可编辑、新增；70 个动作附「官方图解 / 视频」入口（仅外链 CrossFit 官方资源，不下载、不缓存） |
 
 **多语言与外观**
 
@@ -60,6 +60,7 @@
 - **刷新本页面** — 带进度条的缓存清理与 Service Worker 重注册
 - **备注气泡** — 标题旁的 `?` 提供要领说明，桌面悬停、触屏点按
 - **搜索与计数** — 各模块数量随条目增删实时同步
+- **官方动作演示** — 字典页 70 个动作可一键查看 CrossFit 官方三段式图解与演示视频，图片加载中显示占位提示，仅引用官方公开链接、不落地缓存
 
 ## 快速开始
 
@@ -108,7 +109,7 @@
 | :--- | :--- |
 | 应用形态 | 单文件 `index.html`，内联全部 HTML / CSS / JavaScript 与静态数据，零构建、零第三方运行时依赖 |
 | 界面架构 | `body[data-tab]` + `switchTab()` 单屏切换，固定底部 tabbar，适配 iOS 安全区 |
-| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v34`，GH Pages 版 `crossfit-wod-v34-gh`） |
+| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v35`，GH Pages 版 `crossfit-wod-v35-gh`） |
 | PWA 元数据 | `manifest.json` 定义独立显示模式、名称、图标 |
 | 数据持久化 | `localStorage`，导出/导入为 JSON 文件 |
 | 声音与屏幕 | Web Audio API 蜂鸣；Wake Lock API 屏幕常亮（依赖 iOS 18.5+ 主屏幕 PWA） |
