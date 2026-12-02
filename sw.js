@@ -1,4 +1,4 @@
-const CACHE_NAME = 'crossfit-wod-v34-gh';
+const CACHE_NAME = 'crossfit-wod-v35-gh';
 const ASSETS = ['./', './index.html', './crossfit-offline.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', (event) => {
