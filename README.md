@@ -4,7 +4,7 @@
 
 **MyCFWod** — 装在口袋里的 CrossFit 训练手册
 
-[![version](https://img.shields.io/badge/version-v2.18-9ece00?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-v2.18.1-9ece00?style=flat-square)](CHANGELOG.md)
 [![platform](https://img.shields.io/badge/platform-iOS%20%7C%20Android%20%7C%20Web-4078c0?style=flat-square)](docs/USAGE.md)
 [![stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JavaScript-ef8c1c?style=flat-square)](#技术实现)
 [![license](https://img.shields.io/badge/license-Proprietary-d9534f?style=flat-square)](LICENSE)
@@ -109,7 +109,7 @@
 | :--- | :--- |
 | 应用形态 | 单文件 `index.html`，内联全部 HTML / CSS / JavaScript 与静态数据，零构建、零第三方运行时依赖 |
 | 界面架构 | `body[data-tab]` + `switchTab()` 单屏切换，固定底部 tabbar，适配 iOS 安全区 |
-| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v35`，GH Pages 版 `crossfit-wod-v35-gh`） |
+| 离线能力 | Service Worker 预缓存 + 导航请求兜底（缓存名 `crossfit-wod-v36`，GH Pages 版 `crossfit-wod-v36-gh`） |
 | PWA 元数据 | `manifest.json` 定义独立显示模式、名称、图标 |
 | 数据持久化 | `localStorage`，导出/导入为 JSON 文件 |
 | 声音与屏幕 | Web Audio API 蜂鸣；Wake Lock API 屏幕常亮（依赖 iOS 18.5+ 主屏幕 PWA） |
