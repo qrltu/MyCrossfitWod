@@ -4,7 +4,7 @@
 
 **MyCFWod** — 装在口袋里的 CrossFit 训练手册
 
-[![version](https://img.shields.io/badge/version-v2.18.2-9ece00?style=flat-square)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/version-v2.18.3-9ece00?style=flat-square)](CHANGELOG.md)
 [![platform](https://img.shields.io/badge/platform-iOS%20%7C%20Android%20%7C%20Web-4078c0?style=flat-square)](docs/USAGE.md)
 [![stack](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JavaScript-ef8c1c?style=flat-square)](#技术实现)
 [![license](https://img.shields.io/badge/license-Proprietary-d9534f?style=flat-square)](LICENSE)
