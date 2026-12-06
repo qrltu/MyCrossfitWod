@@ -4,6 +4,25 @@
 
 ---
 
+## [v2.18.2] - 第 20–21 批数据合并、内置条目中英文分离
+
+### 数据（第 20 批 + 第 21 批）
+- 新增 7 个训练日（2026-11-16、11-21、11-22、11-23、11-28、11-30、12-05），训练日总数 161 → 168 天
+- 新增 6 个命名 WOD（"The Restless"、"To Dust We Shall Return"、"Titleist"、"Stages of Grief"、"A Great Nothing"、"Elder King"），WOD 总数 101 → 107 个；Hybrid Workout（11-22）按训练日收录，不算命名 WOD
+- 新增动作 3 个（后架弓步 Back Rack Lunge、悬垂肌肉抓 Hang Muscle Snatch、越壶铃波比跳 Burpee over KB），动作总数 176 → 179 个；新增模板 6 个（后蹲 4×4 @86–88%、后蹲 4×4 @88–90%、后蹲 5×3 @90–92%、高翻循环 E2MOM、高抓循环 E2MOM、高翻技术组），模板总数 65 → 71 个
+- 未新增：划船机 Row Erg（库中已有 Row）、壶铃高脚杯深蹲 KB Goblet Squat（库中已有 Goblet Squat），按“已有不重复加”跳过
+
+### 中英文分离（内置条目）
+- 新入库的 7 天课表与 6 个命名 WOD：英文原文存正文，中文译文存独立 `tr:{zh,tw}` 字段，绝不互相覆盖；切换语言时有对应翻译显示翻译、无翻译显示原文
+- `dispTr` / `dispBlocks` 补上 `zh` 分支；编辑器新增“简体中文版”翻译框（`eTrZh`），保存时一并写回 `tr`，编辑内置条目不再丢中文翻译；备份格式向后兼容，`DATA_VER` 保持 1
+- 动作名保持英文在前＋中文翻译的双语格式；WOD 名保留英文专名；旧数据一律不动
+- Service Worker 缓存递增至 `crossfit-wod-v37`
+
+### 计时字段
+- 新块按回填规则填 `tm`：For Time 有 Cap 按 Cap 总时限（Elder King 25′、Stages of Grief 20′、Titleist 20′、To Dust We Shall Return 24′）；Every 4:00 × 5（A Great Nothing）、Every 3:00 × 5（11-21 技术组）按每组时长；E2MOM × 5（高翻/高抓循环）做功 2:00 × 5；The Restless 做功 2:00 / 休 1:00 × 5
+- 11-22 Hybrid Workout（三段混合：2000m 跑 + AMRAP 20 + AMRAP 10）无法用单一做功/休息/轮数表达，留空走兜底，不猜
+- 两条未决歧义继续留空：2025-12-15《The Rats in the Walls》、2026-05-10 HYROX 训练
+
 ## [v2.18.1] - 添加/保存不卡顿、自定义内容不翻译、结构化计时器
 
 ### 性能
